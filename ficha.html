@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ficha Catalográfica</title>
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo"><img src="ImagemLogo/Logo_RIMA_1.png" alt=""></div>
+    <nav>
+      <ul>
+        <li><a href="Index.html" class="active">Início</a></li>
+          <li><a href="Catalogo.html">Catálogo</a></li>
+          <li><a href="Sobrenos.html">Sobre Nós</a></li>
+      </ul>
+  </nav>
+  </header>
+ <a href="Catalogo.html" class="btn-pdf" style="background-color: #8da813; color: #f8f4eb;">
+  Voltar ao Catálogo
+ </a>
+  <main class="ficha-container">
+    <h1 id="titulo"></h1>
+   <p><strong>Trabalho:</strong> <span id="trabalho"></span></p>
+    <p><strong>Descrição:</strong> <span id="descricao"></span></p>
+    <p><strong>Autores:</strong> <span id="autor"></span></p>
+    <p><strong>Ano:</strong> <span id="ano"></span></p>
+    <p><strong>Orientadores:</strong> <span id="orientador"></span></p>
+    <p><strong>Palavras-chave:</strong> <span id="palavraschave"></span></p>
+
+    <!-- Link para abrir o PDF -->
+<p><a id="pdfLink" href="#" target="_blank" class="btn-pdf">📄 Ver PDF do TCC</a></p>
+  </main>
+
+  <!-- Scripts (ordem correta) -->
+  <script src="catalog.js"></script>
+  <script src="ficha.js"></script>
+</body>
+</html>
