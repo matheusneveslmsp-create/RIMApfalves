@@ -1408,7 +1408,7 @@ window.catalogoTCCs = [
         palavraschave: "Reuso de água; Captação; Filtragem; Armazenamento;",
     },
     {
-        titulo: "potêncial Antagônico Fungo Trichoderma - 2026",
+        titulo: "Potêncial Antagônico Fungo Trichoderma - 2026",
         trabalho: "Potencial Antagônico Do Fungo Bioagente *Trichoderma harzianum* Sobre Os Fitopatógenos *Sclerotinia* sp. E *Fusarium* sp.",
         descricao: "A pesquisa teve como objetivo avaliar a capacidade antagônica de Trichoderma harzianum, investigando sua atividade de inibição por meio de ensaios in vitro que avaliam seus diferentes mecanismos inibitórios nos testes de confronto direto e metabólitos voláteis. Para análise dos efeitos associados ao fungo antagonista sob os fitopatógenos, fizeramse duas repetições das triplicatas de cada teste, utilizando-se 5 placas por ensaio, totalizando 30 ensaios por teste, contando as repetições.",
         arquivo: "pdfs/Potêncial Antagônico Trichoderma - 2026.pdf",
