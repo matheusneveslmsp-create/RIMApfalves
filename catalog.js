@@ -1387,6 +1387,16 @@ window.catalogoTCCs = [
         orientador: "Alexsandro Casteliani, Matheus das Neves",
         palavraschave: "Estação Meteorológica Portátil; Monitoramento Meteorológico; Variáveis Atmosféricas; Educação Ambiental;",
     },
+    {
+        titulo: "Catalogação de Rochas e Minerais - 2026",
+        trabalho: "Litoteca Como Ferramenta De Apoio Ao Ensino Técnico Em Meio Ambiente: Catalogação E Reorganização Do Acervo Litológico Da Etec Pedro Ferreira Alves",
+        descricao: "Este trabalho teve como objetivo reorganizar e catalogar o acervo litológico da ETEC Pedro Ferreira Alves, visando aprimorar a litoteca como uma ferramenta pedagógica ativa para o ensino de Geociências no curso técnico em Meio Ambiente. Buscou-se catalogar as amostras de rochas e minerais da instituição, segundo os padrões da União Internacional de Ciências Geológicas (IUGS), por meio da elaboração de um catálogo físico e de uma plataforma digital, a fim de otimizar o acesso às informações e a preservação do patrimônio geológico.",
+        arquivo: "pdfs/Catalogação de Rochas e Minerais - 2026.pdf",
+        autor: "Ana Paula Barboza Pereira; Bruna Pego de Souza; Gabriely Clemente Lovo; Kamilly Beatriz dos Santos; Maria Lia Scaler Ferreira; Marina Sechinato Benvenuto;",
+        ano: 2026,
+        orientador: "Alexsandro Casteliani, Matheus das Neves",
+        palavraschave: "Litoteca; Geociências; Catalogação Litológica; Patrimônio Geológico;",
+    },
 
 
 ];
