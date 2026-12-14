@@ -1371,7 +1371,7 @@ window.catalogoTCCs = [
         titulo: "Biosseurança no Curso de Meio Ambiente - 2026",
         trabalho: "Biossegurança E Segurança No Ensino Técnico Em Meio Ambiente Da Etec Pedro Ferreira Alves",
         descricao: "O presente trabalho tem como objetivo analisar os aspectos de biossegurança e segurança nas aulas práticas e viagens técnicas do curso, considerando as particularidades das atividades desenvolvidas pelos estudantes. Para isso, foi realizada uma pesquisa bibliográfica e documental, contemplando normas regulamentadoras, normas técnicas, manuais institucionais e documentos relacionados à prevenção de riscos.",
-        arquivo: "pdfs/Biosseggurança - 2026.pdf",
+        arquivo: "pdfs/Biossegurança - 2026.pdf",
         autor: "Kauane Estevão De Almeida; Lorena Arruda Terezinha; João Pedro Choqueta Godinho; Murillo Henrique Camargo",
         ano: 2026,
         orientador: "Alexsandro Casteliani, Matheus das Neves",
