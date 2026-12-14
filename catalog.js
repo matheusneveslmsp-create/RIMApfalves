@@ -1357,6 +1357,17 @@ window.catalogoTCCs = [
         orientador: "Alexsandro Casteliani, Matheus das Neves",
         palavraschave: "Esterilização; Fluxo Laminar; Lixo Eletrônico; Ozônio; Protótipo",
     },
+     {
+        titulo: "teste 2026",
+        trabalho: "teste",
+        descricao: "teste",
+        arquivo: "teste",
+        autor: "teste",
+        ano: 2026,
+        orientador: "Alexsandro Casteliani, Matheus das Neves",
+        palavraschave: "teste",
+    },
+
 
 
 ];
