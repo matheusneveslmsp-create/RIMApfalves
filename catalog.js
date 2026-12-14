@@ -1361,7 +1361,7 @@ window.catalogoTCCs = [
         titulo: "Fatores Abióticos no Comportamento da Abelha Jataí",
         trabalho: "A Influência Dos Fatores Abióticos No Comportamento Externo Da Abelha Tetragonisca Angustula (Jataí): Uma Análise Com Monitoramento De Colmeia",
         descricao: "A criação de abelhas sem ferrão (meliponicultura) apresenta grande importância para a polinização das plantas e a conservação do meio ambiente. Dentre as espécies criadas, destaca-se a abelha Tetragonisca angustula (Jataí), cuja atividade externa pode ser influenciada pelas condições ambientais. Este trabalho teve como objetivo acompanhar o comportamento de oito colônias de abelhas Jataí, observando aspectos relacionados à temperatura e à umidade relativa do ar, à atividade de voo e à variação da massa das caixas",
-        arquivo: "pdfs/Comportamento J'ataí - 2026.pdf",
+        arquivo: "pdfs/Comportamento Jataí - 2026.pdf",
         autor: " Ana Luiza Montejano Lima; Jhenifer Ellen Custódio; Juan Lucas Delcaro Rodrigues; Rafaela Da Silva Benedito",
         ano: 2026,
         orientador: "Alexsandro Casteliani, Matheus das Neves",
