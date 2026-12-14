@@ -1417,7 +1417,16 @@ window.catalogoTCCs = [
         orientador: "Alexsandro Casteliani, Matheus das Neves",
         palavraschave: "Controle Biológico; Antagonismo Fúngico; Trichoderma harzianum; Fusarium sp.; Sclerotinia sp.",
     },
-
+    {
+        titulo: "Estação Didática Móvel de Zoologia - 2026",
+        trabalho: "Estação Didática Móvel De Zoologia: Desenvolvimento E Contribuições Educacionais Para O Curso Técnico Em Meio Ambiente.",
+        descricao: "O presente trabalho aborda a revitalização, ampliação e organização de uma coleção zoológica didática como ferramenta de apoio ao ensino de Zoologia e à educação ambiental. O estudo teve como objetivo transformar o acervo biológico do laboratório multidisciplinar da Etec Pedro Ferreira Alves em uma Estação Didática Portátil de Zoologia, por meio da incorporação de novos espécimes, da realização de procedimentos de curadoria e da elaboração de um sistema de catalogação física e digital.",
+        arquivo: "pdfs/Estação Didática Móvel de Zoologia - 2026.pdf",
+        autor: "Ana Carolina Gonçalves Leandro; João Pedro Ribeiro Cândido; Letícia Garino; Maria Eduarda Benatti De Godoy; Matheus Henrique Francato",
+        ano: 2026,
+        orientador: "Alexsandro Casteliani, Matheus das Neves",
+        palavraschave: "Zoologia; Coleção Didática; Curadoria; Biodiversidade; Educação Ambiental;",
+    },
 
 ];
 
