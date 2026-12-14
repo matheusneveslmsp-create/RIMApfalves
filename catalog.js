@@ -1358,16 +1358,25 @@ window.catalogoTCCs = [
         palavraschave: "Esterilização; Fluxo Laminar; Lixo Eletrônico; Ozônio; Protótipo",
     },
      {
-        titulo: "Fatores Abióticos no Comportamento da Abelha Jataí",
+        titulo: "Fatores Abióticos no Comportamento de Abelhas Jataí - 2026",
         trabalho: "A Influência Dos Fatores Abióticos No Comportamento Externo Da Abelha Tetragonisca Angustula (Jataí): Uma Análise Com Monitoramento De Colmeia",
         descricao: "A criação de abelhas sem ferrão (meliponicultura) apresenta grande importância para a polinização das plantas e a conservação do meio ambiente. Dentre as espécies criadas, destaca-se a abelha Tetragonisca angustula (Jataí), cuja atividade externa pode ser influenciada pelas condições ambientais. Este trabalho teve como objetivo acompanhar o comportamento de oito colônias de abelhas Jataí, observando aspectos relacionados à temperatura e à umidade relativa do ar, à atividade de voo e à variação da massa das caixas",
         arquivo: "pdfs/Comportamento Jataí - 2026.pdf",
-        autor: " Ana Luiza Montejano Lima; Jhenifer Ellen Custódio; Juan Lucas Delcaro Rodrigues; Rafaela Da Silva Benedito",
+        autor: "Ana Luiza Montejano Lima; Jhenifer Ellen Custódio; Juan Lucas Delcaro Rodrigues; Rafaela Da Silva Benedito",
         ano: 2026,
         orientador: "Alexsandro Casteliani, Matheus das Neves",
-        palavraschave: " Tetragonisca angustula; Meliponicultura; Termorregulação; Microclima; Forrageamento;",
+        palavraschave: "Tetragonisca angustula; Meliponicultura; Termorregulação; Microclima; Forrageamento;",
     },
-
+    {
+        titulo: "biosseurança no curso de Meio Ambiente - 2026",
+        trabalho: "Biossegurança E Segurança No Ensino Técnico Em Meio Ambiente Da Etec Pedro Ferreira Alves",
+        descricao: "o presente trabalho tem como objetivo analisar os aspectos de biossegurança e segurança nas aulas práticas e viagens técnicas do curso, considerando as particularidades das atividades desenvolvidas pelos estudantes. Para isso, foi realizada uma pesquisa bibliográfica e documental, contemplando normas regulamentadoras, normas técnicas, manuais institucionais e documentos relacionados à prevenção de riscos.",
+        arquivo: "pdfs/Biosseggurança - 2026.pdf",
+        autor: "Kauane Estevão De Almeida; Lorena Arruda Terezinha; João Pedro Choqueta Godinho; Murillo Henrique Camargo",
+        ano: 2026,
+        orientador: "Alexsandro Casteliani, Matheus das Neves",
+        palavraschave: "Biossegurança; Segurança; Prevenção de riscos; Ensino técnico; Meio ambiente;",
+    },
 
 
 ];
