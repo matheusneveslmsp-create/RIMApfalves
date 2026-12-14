@@ -1340,7 +1340,7 @@ window.catalogoTCCs = [
         autor: "Luiz Henrique Delgado dos Santos; Maria Clara de Lima Selegaço; Maria Eduarda Fernandes; Maria Eduarda Pereira de Souza; Maria Elisa Rodrigues Pichiteli; Pedro Diego Ishiyama do Nascimento; Vitoria Ueler Antunes;",
         ano: 2025,
         orientador: "Alexsandro Casteliani, Matheus das Neves",
-        palavraschave: "Adubação Orgânica; Crescimento; Phaseolus Vulgaris l.; Cultivo; Práticas Sustentáveis",
+        palavraschave: "Adubação Orgânica; Crescimento; Phaseolus Vulgaris l.; Cultivo; Práticas Sustentáveis;",
     }, 
 
 
@@ -1355,7 +1355,7 @@ window.catalogoTCCs = [
         autor: "Abkelly Kauãny Oliveira Foge; Kauane Melo De Souza; Luana Góes Simião; Maria Júlia De Avila Choquetta; Sophia Lessa Vicente;",
         ano: 2025,
         orientador: "Alexsandro Casteliani, Matheus das Neves",
-        palavraschave: "Esterilização; Fluxo Laminar; Lixo Eletrônico; Ozônio; Protótipo",
+        palavraschave: "Esterilização; Fluxo Laminar; Lixo Eletrônico; Ozônio; Protótipo;",
     },
      {
         titulo: "Fatores Abióticos no Comportamento de Abelhas Jataí - 2026",
@@ -1368,14 +1368,24 @@ window.catalogoTCCs = [
         palavraschave: "Tetragonisca angustula; Meliponicultura; Termorregulação; Microclima; Forrageamento;",
     },
     {
-        titulo: "biosseurança no curso de Meio Ambiente - 2026",
+        titulo: "Biosseurança no Curso de Meio Ambiente - 2026",
         trabalho: "Biossegurança E Segurança No Ensino Técnico Em Meio Ambiente Da Etec Pedro Ferreira Alves",
-        descricao: "o presente trabalho tem como objetivo analisar os aspectos de biossegurança e segurança nas aulas práticas e viagens técnicas do curso, considerando as particularidades das atividades desenvolvidas pelos estudantes. Para isso, foi realizada uma pesquisa bibliográfica e documental, contemplando normas regulamentadoras, normas técnicas, manuais institucionais e documentos relacionados à prevenção de riscos.",
+        descricao: "O presente trabalho tem como objetivo analisar os aspectos de biossegurança e segurança nas aulas práticas e viagens técnicas do curso, considerando as particularidades das atividades desenvolvidas pelos estudantes. Para isso, foi realizada uma pesquisa bibliográfica e documental, contemplando normas regulamentadoras, normas técnicas, manuais institucionais e documentos relacionados à prevenção de riscos.",
         arquivo: "pdfs/Biosseggurança - 2026.pdf",
         autor: "Kauane Estevão De Almeida; Lorena Arruda Terezinha; João Pedro Choqueta Godinho; Murillo Henrique Camargo",
         ano: 2026,
         orientador: "Alexsandro Casteliani, Matheus das Neves",
         palavraschave: "Biossegurança; Segurança; Prevenção de riscos; Ensino técnico; Meio ambiente;",
+    },
+    {
+        titulo: "Estação Meteorológica Portatil - 2026",
+        trabalho: "Implantação De Uma Estação Meteorológica Portátil Como Ferramenta De Apoio Ao Ensino No Curso Técnico Em Meio Ambiente",
+        descricao: "O presente trabalho teve como objetivo implantar uma estação meteorológica portátil na ETEC Pedro Ferreira Alves, localizada em Mogi Mirim – SP, como ferramenta de apoio ao ensino no curso Técnico de Meio Ambiente, possibilitando o monitoramento das condições atmosféricas locais e a ampliação dos recursos para atividades práticas.",
+        arquivo: "pdfs/Estação Meteorológica Portatil - 2026.pdf",
+        autor: "Clara Zorzetto Matielo; Kauã Henrique De Melo; Laís Fernanda Pereira De Oliveira; Lorena Silva Barbosa; Melissa D’ Oliveira Machado; Raphael Mariccuti Dante; Samuel Lucas Souza;",
+        ano: 2026,
+        orientador: "Alexsandro Casteliani, Matheus das Neves",
+        palavraschave: "Estação Meteorológica Portátil; Monitoramento Meteorológico; Variáveis Atmosféricas; Educação Ambiental;",
     },
 
 
