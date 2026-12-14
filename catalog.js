@@ -1397,6 +1397,17 @@ window.catalogoTCCs = [
         orientador: "Alexsandro Casteliani, Matheus das Neves",
         palavraschave: "Litoteca; Geociências; Catalogação Litológica; Patrimônio Geológico;",
     },
+     {
+        titulo: "Reaproveitamento de Água da Chuva - 2026",
+        trabalho: "Reaproveitamento De Água Da Chuva Para Irrigar Uma Plantação",
+        descricao: "O tema desse trabalho é reuso de água da chuva, ou seja, reutilizar um recurso que é natural, seu principal objetivo é buscar a sustentabilidade com a ajuda de um sistema de gotejamento com água da chuva, esse sistema vai ajudar a diminuir o consumo de água potável para fins não potáveis, por exemplo, irrigação de jardins, irrigação de hortas, limpezas de calçadas e quintais, o reuso de água também ajuda a prevenir o desabastecimento de água potável.",
+        arquivo: "pdfs/Reuso de Água da Chuva - 2026.pdf",
+        autor: "José Gabriel Duarte da Silva",
+        ano: 2026,
+        orientador: "Alexsandro Casteliani, Matheus das Neves",
+        palavraschave: "Reuso de água; Captação; Filtragem; Armazenamento;",
+    },
+    
 
 
 ];
